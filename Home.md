@@ -43,7 +43,7 @@ app.Game.Mouse.xPos() - return mouse x
 app.Game.Mouse.yPos() - return mouse y
 app.Game.Mouse.down() - return down button
 ----------------------------------------------------------
-app.Game.Touch = mouse class
+app.Game.Touch = touch class
 app.Game.Touch.xPos() - return Touch x
 app.Game.Touch.yPos() - return Touch y
 app.Game.Touch.down() - return 1 or 0 (1 - touch down; 0 - touch no down)
