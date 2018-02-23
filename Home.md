@@ -28,7 +28,7 @@ app.display.background(background color); - set background color
 app.display.backgroundImage(img); - set background image
 ----------------------------------------------------------
 app.Game.Audio(file,[repeat play]); - audio class
-app.Game.play(); - play audio file (only mp3)
+Audio.play(); - play audio file (only mp3)
 ----------------------------------------------------------
 app.Game.Keyboard; - keyboard class
 app.Game.Keyboard.downKey(); - return key name
