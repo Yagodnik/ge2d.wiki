@@ -6,6 +6,9 @@ var app = new App();
 app.width = width of canvas
 app.height = height of canvas
 ---------------------------------------------------------
+app.Game.speaker.setLang(lang); - set language of speaker
+app.Game.speaker.speak(text); - speak text
+---------------------------------------------------------
 app.Game - class for control game
 app.Game.loopFPS(FPS for game loop);
 app.Game.loop(loop function);
