@@ -13,7 +13,7 @@ app.Game - class for control game
 app.Game.loopFPS(FPS for game loop);
 app.Game.loop(loop function);
 app.Game.loopStop(); - stop game loop
-app.Game.BoxCollider(rect1, rect2); - use for get collisions between shapes
+app.display.BoxCollider(rect1, rect2); - use for get collisions between shapes
 ---------------------------------------------------------
 app.Game.Rect(x,y, w, h, [fc, sc]); - make rect object
 Rect.move(dx, dy); - move shape by dx, dy
